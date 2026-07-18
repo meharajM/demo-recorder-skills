@@ -9,6 +9,9 @@ The product-flow rule is deliberate: a screenshot sequence must never stand in f
 The canonical package is [`skills/demo-recorder`](skills/demo-recorder). It follows the [Agent Skills specification](https://agentskills.io) and uses only a `SKILL.md` entry point plus optional scripts, references, and assets.
 
 ```sh
+# GitHub Skills CLI — replace `codex` with the host you use
+gh skill install meharajM/demo-recorder-skills demo-recorder --agent codex --scope user
+
 # Any host supported by the Skills CLI
 npx skills add meharajM/demo-recorder-skills --skill demo-recorder --global
 
