@@ -1,5 +1,8 @@
 # Demo Recorder Skills
 
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-open%20standard-111827)](https://agentskills.io/specification)
+[![skills.sh](https://skills.sh/b/meharajM/demo-recorder-skills)](https://skills.sh/meharajM/demo-recorder-skills/demo-recorder)
+
 An open, portable Agent Skill for producing trustworthy narrated product videos from live application flows. It plans a video, obtains explicit approval for the brief and narration, captures real clicks/inputs/uploads/results, generates approved voiceover, assembles the output, and validates timing, media, privacy, and on-screen evidence.
 
 The product-flow rule is deliberate: a screenshot sequence must never stand in for an action the narration claims to show.
