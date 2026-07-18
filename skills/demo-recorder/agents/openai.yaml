@@ -1,0 +1,7 @@
+interface:
+  display_name: "Demo Recorder"
+  short_description: "Plan and produce narrated product demos"
+  default_prompt: "Use $demo-recorder to plan, record, narrate, assemble, and validate this product demo."
+
+policy:
+  allow_implicit_invocation: true

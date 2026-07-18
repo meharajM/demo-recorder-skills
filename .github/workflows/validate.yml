@@ -1,0 +1,26 @@
+name: Validate skill
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate metadata and scripts
+        shell: bash
+        run: |
+          set -euo pipefail
+          skill=skills/demo-recorder/SKILL.md
+          test -f "$skill"
+          test "$(sed -n '1p' "$skill")" = '---'
+          sed -n '2,/^---$/p' "$skill" | grep -Eq '^name: demo-recorder$'
+          sed -n '2,/^---$/p' "$skill" | grep -Eq '^description: .+'
+          for script in skills/demo-recorder/scripts/*.sh; do bash -n "$script"; done
+          python3 -m py_compile skills/demo-recorder/scripts/generate_narration.py
